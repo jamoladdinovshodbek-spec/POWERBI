@@ -31,13 +31,13 @@ This dashboard was created for **Job Sekkers, Job Transitioners, are Job Swapper
 
 ### Page 1: High-Level Market View
 
-![dashboard page 1](Photos/photo_2026-06-10_07-10-11.jpg)
+![dashboard page 2](Photos/photo_2026-06-10_07-10-07.jpg)
 
 This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
 
 
 ### Page 2: Job Title Drill Through 
-![dashboard page 2](Photos/photo_2026-06-10_07-10-07.jpg)
+![dashboard page 1](Photos/photo_2026-06-10_07-09-18.jpg)
 
 
 This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
